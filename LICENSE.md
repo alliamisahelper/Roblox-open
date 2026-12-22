@@ -1,1 +1,1 @@
-https://www.roblox.com/
+https://www.google.com/goto?url=CAESVQHEIkXXYTLZ05v38REtPUCNFzvo8-TT9esEzo0ScrD2KJ0W-Iz8wcG003ywy-0WbqksdCud1ClBqsKE5bevd81Pfm62F2UAVkHsHlf51wokCdJF8zM
